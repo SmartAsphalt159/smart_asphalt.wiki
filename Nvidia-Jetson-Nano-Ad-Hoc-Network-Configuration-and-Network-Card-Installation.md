@@ -43,3 +43,14 @@ Assuming that two devices have been configured to connect on the same Ad-Hoc net
 **The Test Is Complete!** 
 
 ## Card Configuration Features
+
+The Intel AC8265 has many features that can be enabled and disabled however in the debian Jetson Tegra environment not all these features are effected. 
+
+`iwconfig` is a common command that allows for card characteristic features to be modified. For instance transmission power, bit-rate, etc can be affected by this, for more in depth information on the command you can view more detail at [Computerhope](https://www.computerhope.com/unix/iwconfig.htm).
+
+To modify the transmission power attenuation you can run `iwconfig [interface] txpower [int]`. An example is `iwconfig wlan0 txpower 10`. 
+> Note: You do not need to restart for these changes to take effect, also setting txpower to 0 will turn off the interface.
+
+## Wiki Authors
+* Adrian Osorio (Undergraduate CSE)
+* Andrew Kettle (Undergraduate CPE)
