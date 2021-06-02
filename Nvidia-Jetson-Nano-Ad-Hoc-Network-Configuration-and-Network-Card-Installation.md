@@ -15,7 +15,7 @@ To configure an Ad-Hoc network on the Nvidia Jetson Nano, its quite simple and f
 
 1. Open up a terminal and type `sudo vi /etc/network/interfaces`, this should open up a almost empty file. (note you can use any text editor to open the file)
 2. Interfaces is where we will configure the network behavior at startup, its suggested to comment out any existing configuration to not interfere with the new changes.
-3. Add to the configuration a series of lines like this to enable Ad-hoc
+3. Add these lines to the interfaces file to enable Ad-Hoc:
 ```
 auto wlan0
 iface wlan0 inet static
@@ -25,4 +25,21 @@ iface wlan0 inet static
     wireless-essid carnet
     wireless-mode ad-hoc
 ```
-stuff
+> In the example above note that the interface we used was called wlan0 if you have multiple interfaces then you should verify which device is being used with the `ifconfig` command. Also note that the ip and netmask address were examples utilize whichever scheme is best and ensure each device has a unique ip, this method is for static ip assignment. You can use other channels than 1 but ensure that all devices use the same channel. The essid can be any name, but all devices must share the same.
+4. You must restart the Jetson Nano for the changes to take effect, in this case you will not have internet access after restart. Use `sudo reboot`.
+5. Once restarted go back to the terminal and run `ifconfig` do you see the address that was specified for wlan0. if you do then the changes have been made. If not their may be an issue with the interfaces file.
+6. Type iwconfig and see if wlan0 is in ad-hoc mode and has a cell address assigned along with the other correct parameters as specified.
+
+**The setup is complete!** 
+
+## Testing and Connecting to Another Device on same Ad-Hoc network
+Assuming that two devices have been configured to connect on the same Ad-Hoc network, we can test if they can communicate.
+1. Start both devices turned off
+2. Start one device and make sure that it's network interface is on by typing `iwconfig` into the terminal. If you see all is their then continue if you see nothing or items appear wrong correct them. (Note: Pay attention to the cell address)
+3. Start the other device afterwards and verify with `iwconfig` again if everything started correctly. Here pay attention to the cell address and verify both devices share the same cell address.
+> If both devices do not, we must trouble shoot, on one device run `sudo iwlist wlan0 scan` this should help the device find the correct cell address to utilize. If this does not work restart the device you ran the iwlist command on and see if it gets the address.
+4. Once devices have the same cell address and information, to test if they see each other, ping them utilizing the `ping` command, you should receive immediate feedback and responses. 
+
+**The Test Is Complete!** 
+
+## Card Configuration Features
