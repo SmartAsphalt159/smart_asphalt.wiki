@@ -15,5 +15,5 @@ You should be able to toggle between these modes as needed by following steps 2 
 
 TODO: Add Images
 
-## Authors
-* Adrian Osorio
+## Wiki Authors
+* Adrian Osorio (Undergrad CSE)
