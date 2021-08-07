@@ -7,7 +7,9 @@ Smart Asphalt is part of an Undergraduate Research Opportunity Program Project u
 Though not all goals were achieved, the team was able to develop 3 vehicle testbeds with their own set of vehicles that are able to communicate and operate autonomously. More work can be done to achieve a better and refined system for future students.
 
 ## Wiki Table of Contents
-### Developer Resources
+### Software Developer Resources
+
+### Hardware Developer Resources
 
 ### Media
 
