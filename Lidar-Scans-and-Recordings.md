@@ -1,8 +1,10 @@
 ## Overview
 This article will go over what's necessary to record and log data collected from the LIDAR, for later analysis and playback.
 
-### Prerequisites
-* 
+### Prerequisites/Requirements
+* FFmpeg
+* matplotlib
+* numpy
 
 ## How To Record LIDAR Data of The System
 Currently what is recorded, to create the playbacks, is stored in a CSV file with 4 columns that are titled **Time Added** (The time the reading was taken), **Angle** (The angle measurement that was taken in Degrees), **Strength** (intensity which ranges from 0 (low) to 15 (high)), **Distance** (In millimeters of object pinged). CSV files is generated and deposited in the src directory, if it is desired to be stored in another location that must be change manually within the DataLogger class.
