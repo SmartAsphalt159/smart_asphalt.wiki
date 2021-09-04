@@ -1,15 +1,17 @@
 ### BOM
 
+***
+
 ### Setting Up PWM Pins Jetson Nano
 Steps to configure the GPIO pins to PWM format.  
 
 1. On the Jetson it seems there are two main pins that are preconfigured to support PWM, those being pins 32 and 33, which are referred to as pwm0 and pwm2. To enable these pins you will need to run Jetson-IO by running `sudo /opt/nvidia/jetson-io/jetson-io.py`. If more PWM pins are desired are desired and expansion board may be needed.
 > This is the Screen you will get (use arrow keys to scroll between options/space bar to select an option)
-![Jetson io config menu if missing refer to video](https://pasteboard.co/Kj4dZbx.png)
+![Jetson io config menu if missing refer to video](https://ibb.co/tpN6Ptb)
 
 2. Select Configure 40-Pin Expansion Header, which will bring up this menu.
 **(Press space bar on options you wish to enable)**
-![If Image Missing Please refer to videos in references for a visual guide](https://pasteboard.co/Kj4eo0t.png)
+![If Image Missing Please refer to videos in references for a visual guide](https://ibb.co/3WYRL2q)
 > You can enable the PWM pins that you desire, but there are only two options.
 3. You will be prompted to reboot to enable the configuration so make sure to do that and also save any information on your Jetson model.
 4. To test pwm the code from [Link to example PWM code](https://github.com/NVIDIA/jetson-gpio/blob/master/samples/simple_pwm.py )
