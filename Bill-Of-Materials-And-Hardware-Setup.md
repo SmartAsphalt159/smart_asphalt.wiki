@@ -1,4 +1,4 @@
-### BOM
+### Bill of Materials
 
 ***
 
