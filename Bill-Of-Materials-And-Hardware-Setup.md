@@ -19,6 +19,8 @@ You may need to modify the code depending on what pins are used and the desired 
 Reference Links
 
 [1]. https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%20Linux%20Driver%20Package%20Development%20Guide/hw_setup_jetson_io.html (hardware pin config reference)
+
 [2]. https://github.com/NVIDIA/jetson-gpio/blob/master/samples/simple_pwm.py (pwm example code)
+
 [3]. https://www.youtube.com/watch?v=eImDQ0PVu2Y (Youtube tutorial)
 
