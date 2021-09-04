@@ -11,7 +11,7 @@ Steps to configure the GPIO pins to PWM format.
 
 2. Select Configure 40-Pin Expansion Header, which will bring up this menu.
 **(Press space bar on options you wish to enable)**
-![If Image Missing Please refer to videos in references for a visual guide](https://ibb.co/3WYRL2q)
+![If Image Missing Please refer to videos in references for a visual guide](https://ibb.co/tpN6Ptb)
 > You can enable the PWM pins that you desire, but there are only two options.
 3. You will be prompted to reboot to enable the configuration so make sure to do that and also save any information on your Jetson model.
 4. To test pwm the code from [Link to example PWM code](https://github.com/NVIDIA/jetson-gpio/blob/master/samples/simple_pwm.py )
